@@ -1,0 +1,80 @@
+{
+  "timestamp": "2025-10-19T11:56:03.502030",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 16,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760855163,
+      "text": "🤖 AI Response:\n\nIt appears that there might be some confusion or a mix-up in your query. Based on the details you provided (\"lavanya gautam from srid\"), it's not clear what specific information you are seeking. Here are the details related to the names and subjects found in the search results:\n\n1. **Lavanya Thiruvali Sunderarajan** is an IT professional with extensive experience in Data Science, Generative AI, Vector DB, Full stack development, Networking, Cybersecurity, and Cloud Computing [linkedin.com](https://linkedin.com/in/lavanya-sunderarajan-199a445).\n\n2. **The Lavanya Banquet Noida** is a top banquet hall located in Gautam Buddha Nagar and could be related if you were looking for event spaces in that region [joonsquare.com](https://www.joonsquare.com/banquet-halls/the-lavanya-banquet-gautam-buddh-nagar).\n\n3. **Sridhar Lagadapati** is the founder of Sirisuns Entertainment, formerly Larsco Entertainment, based in Hyderabad, Telangana, India. The company produces Telugu films and content for television [en.wikipedia.org](https://en.wikipedia.org/wiki/Sridhar_Lagadapati).\n\nIf none of these is what you meant, please provide more details or clarify your query so I can assist you better.\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 1607 prompt tokens, 285 completion tokens, 1892 total tokens\n\n⏰ Generated at: 2025-10-19 11:56:00",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 498,
+          "length": 12,
+          "type": "url"
+        },
+        {
+          "offset": 512,
+          "length": 52,
+          "type": "url"
+        },
+        {
+          "offset": 728,
+          "length": 14,
+          "type": "url"
+        },
+        {
+          "offset": 744,
+          "length": 79,
+          "type": "url"
+        },
+        {
+          "offset": 1026,
+          "length": 16,
+          "type": "url"
+        },
+        {
+          "offset": 1044,
+          "length": 48,
+          "type": "url"
+        },
+        {
+          "offset": 1214,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1243,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1314,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "https://linkedin.com/in/lavanya-sunderarajan-199a445"
+      }
+    }
+  }
+}

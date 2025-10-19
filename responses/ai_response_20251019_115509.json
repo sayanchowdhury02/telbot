@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-10-19T11:55:09.869511",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "id": "gen-1760855104-V3tMpGSpBiVusao2rKiI",
+    "provider": "OpenAI",
+    "model": "openai/gpt-4-turbo",
+    "object": "chat.completion",
+    "created": 1760855106,
+    "choices": [
+      {
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I couldn't find any specific information about a person named Lavanya Gautam associated with the YMCA or CRIS in the provided search results. However, you can find information about Christopher Gautam Hota and his involvement with the YMCA [here](https://www.bnymca.org/news/finding-hope-community-y-story-christopher-topher-gautam-hota). If you meant someone else or have other queries, feel free to let me know and I'll do my best to help!",
+          "refusal": null,
+          "reasoning": null,
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Finding Hope & Community at the Y: The Story of Christopher \"Topher\" Gautam Hota",
+                "url": "https://www.bnymca.org/news/finding-hope-community-y-story-christopher-topher-gautam-hota",
+                "content": " Christopher Gautam Hota’s journey has taken him across the Midwest, from Ohio to Indiana, from Arkansas to Illinois. It is a story marked by both struggle and hope — a proof to the impact a single act of kindness can have on a person’s life.  Christopher’s path to Bloomington was far from linear. Born in Louisiana and raised throughout the Midwest, he moved often due to his parents’ work with the VA hospital system.  His early career was promising; he found his niche in technology while studying in Milwaukee, eventually landing a role as a network administrator at the University of Arkansas at Little Rock."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Celebrating women’s leadership: Empowering women and breaking barriers",
+                "url": "https://www.ymca.int/celebrating-womens-leadership-empowering-women-and-breaking-barriers/",
+                "content": "“It may sometimes feel like a cliché,” said Eunice Ogolo, Director of Girl Capital at CIFF, “but women continue to be disproportionately impacted by many issues, and the empowerment of women will continue to remain relevant.” Eunice delivered this powerful message as the keynote speaker during a packed 90-minute session on Women’s Leadership on 21 October 2024 at the YMCA Accelerator Summit in Mombasa. The discussion featured three women from **YMCA Kenya,** along with a panel of YMCA leaders, including Sunita Suna from the **Asia and Pacific Alliance of YMCAs;** Jillian Law from **YMCA Scotland,** and Mai Jarrar from the **East Jerusalem YMCA."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "A Gymnasts’ Road to Y Nationals",
+                "url": "https://www.ymcapkc.org/blog/gymnasts-road-to-ynationals",
+                "content": "![Gymnastics team poses for a team photo at the YMCA](https://www.ymcapkc.org/sites/default/files/styles/node_news/public/2024-06/image-_4_.jpg?h=9c4c0580&itok=7tWDrnLT) Gymnastics is a unique sport that combines grace, strength, and artistry, which is then put on display for all to see. Our gymnastics program focuses on building up our athletes to be strong team players and good competitors. Destiny, a gymnast from the Crystals gymnastics team, loves the “friendships you make,” and her teammate Justice’s favorite thing about the Y’s program is how the “coaches are fun and supportive.” The path to nationals has been one filled with challenges and triumphs for our gymnasts. They started the competition season off with local meets, where they began to evaluate skills and gain experience."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "2021 tax list district summary",
+                "url": "https://www.readingtontwpnj.gov/images/tax-assessor/Tax-List-2021.pdf",
+                "content": "------------------------------------------------------------------------------------------------------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------  STATE OF NEW JERSEY HUNTERDON COUNTY | CERTIFICATION BY COUNTY BOARD | I (WE) ________________________________ ASSESSOR(S) OF THE | THIS IS TO CERTIFY THAT THE FOREGOING IS A TRUE AND TAXING DISTRICT OF READINGTON TWP DO SWEAR (OR AFFIRM) | COMPLETE RECORD OF THE TAXES ASSESSED FOR THE YEAR 2021 IN THE THAT THE FOREGOING TAX LIST AND TAX DUPLICATE CONTAIN THE | TAXING DISTRICT OF READINGTON TWP , COUNTY OF VALUATIONS OF ALL THE PROPERTY LIABLE TO TAXATION IN THE TAXING | HUNTERDON , NEW JERSEY, AND THAT $ 3,308,032,263 IS THE DISTRICT IN WHICH I (WE) AM (ARE) TAX ASSESSOR(S), AND THAT | NET VALUATION TAXABLE AND $ IS THE NET VALUATION SUCH PROPERTY HAS BEEN VALUED WITHOUT FAVOR OR PARTIALITY AT | ON WHICH COUNTY TAXES AND REGIONAL OR CONSOLIDATED SCHOOL TAXES ITS TAXABLE VALUE AND I (WE) HAVE ALLOWED ONLY SUCH EXEMPTIONS | ARE APPORTIONED."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "List of Rhodes Scholars",
+                "url": "https://en.wikipedia.org/wiki/List_of_Rhodes_Scholars",
+                "content": "| [Chester Martin](https://en.wikipedia.org/wiki/Chester_Martin) | [University of New Brunswick](https://en.wikipedia.org/wiki/University_of_New_Brunswick) | [Balliol](https://en.wikipedia.org/wiki/Balliol_College,_Oxford) | 1904 | Canada | Historian; president of the [Canadian Historical Association](https://en.wikipedia.org/wiki/Canadian_Historical_Association) (1928-1929) | | [Harold Merriam](https://en.wikipedia.org/wiki/H._G._Merriam) | [University of Wyoming](https://en.wikipedia.org/wiki/University_of_Wyoming) | [Lincoln](https://en.wikipedia.org/wiki/Lincoln_College,_Oxford) | 1904 | United States | Literature professor | | [David Porter](https://en.wikipedia.org/wiki/David_Richard_Porter) | [Bowdoin College](https://en.wikipedia.org/wiki/Bowdoin_College) | [Trinity](https://en.wikipedia.org/wiki/Trinity_College,_Oxford) | 1904 | United States | [YMCA](https://en.wikipedia.org/wiki/YMCA) advocate | | [Ellis Robins](https://en.wikipedia.org/wiki/Ellis_Robins,_1st_Baron_Robins) | [University of Pennsylvania](https://en.wikipedia.org/wiki/University_of_Pennsylvania) | [Christ Church](https://en.wikipedia.org/wiki/Christ_Church,_Oxford) | 1904 | United States | Businessman | | [Arthur Roe](https://en.wikipedia.org/wiki/Arthur_Stanley_Roe) | [Balliol](https://en.wikipedia.org/wiki/Balliol_College,_Oxford) | 1904 | Australia | Medical doctor |"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "system_fingerprint": "fp_de235176ee",
+    "usage": {
+      "prompt_tokens": 1923,
+      "completion_tokens": 102,
+      "total_tokens": 2025,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

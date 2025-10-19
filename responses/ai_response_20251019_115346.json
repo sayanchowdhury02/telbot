@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-10-19T11:53:46.827839",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "id": "gen-1760855020-w2TsCZHPusSFJbXYwTDK",
+    "provider": "OpenAI",
+    "model": "openai/gpt-4-turbo",
+    "object": "chat.completion",
+    "created": 1760855021,
+    "choices": [
+      {
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Yadheedhya is an Applied AI Engineer at Pear Protocol. He has contributed significantly to the development of AI technologies, including working on the summarization model for wikis at IQ.Wiki on the blockchain. Yadheedhya played a crucial role in tuning the Flan-T-5 base model with custom datasets, optimizing it from few-shot inference to zero-shot inference, and reducing the cost per inference relative to OpenAI's GPT-3.\n\nHe is involved in deploying models in serverless environments and integrating them with REST APIs in the backend. Additionally, Yadheedhya has made major contributions to the IQ GPT (AI Search Engine), using the Langchain framework for various modules in workflow, implementing different scraping techniques to prepare the IQ GPT backend, and working with APIs like coingeko and blockchair, as well as managing a PostgreSQL database for vector storage. \n\nFor more details on his professional background and contributions, you could check his [LinkedIn profile](https://in.linkedin.com/in/yadheedhya).",
+          "refusal": null,
+          "reasoning": null,
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Yadheedhya - Building Pear Protocol - LinkedIn",
+                "url": "https://in.linkedin.com/in/yadheedhya",
+                "content": "### Applied AI Engineer at [Pear Protocol]<web_link> AI engineer by day, caffeine-fueled coding machine by night🚀. I can debug your code and your life problems, but I can't promise to fix either🙂. hates radish😐Wiki - https://iq.wiki/wiki/yadheedhya-indugubillisend me memes at yadheedhya@pearprotocol.io - ### Applied AI Engineer at [Pear Protocol]<web_link> - Summarization model for wikis of IQ.Wiki on the blockchain. Worked on tunning Flan-T5 base with custom datasets, optimised from few shot inference to Zero Shot inferece. Reducing cost per inference relative to OpenAI GPT3. Deployed model in the serverless and fetch rest API in the backend.- Major contribution into IQ GPT(AI Search Engine) used cutting edge framework langchain for various modules in workflow, implemented different scraping techniques to prepare iq gpt backend, worked on coingeko and blockchair apis, also worked on postgres database for vector store"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Yadheedhya.i Yadheedhya06 - GitHub",
+                "url": "https://github.com/Yadheedhya06",
+                "content": " Software engineer by day, caffeine-fueled coding machine by night. I can debug your code and your life problems, but I can't promise to fix either."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Voting Page | IQ - IQ AI",
+                "url": "https://iq.iqai.com/dashboard/voting",
+                "content": "Dear Brainies, IQ holders, visionaries, and dreamers —\\ Let me introduce to you a potentially life-changing wealth proposal for the future of IQ:\\ ❌ Halt the 4,333,333 daily IQ mint sales for 6 to 12 months\\ ✅ Let those tokens still be minted — but instead of selling them, send them to the treasury for safekeeping\\ ✅ Let’s use a portion of the existing treasury (ETH, BTC, stables) to buy back our own token\\ • Our treasury is strong, but our token is undervalued.\\ • We are selling IQ in a weak market, hurting price and morale.\\ • This move gives holders a real reason to HODL — showing we believe in the long-term value of IQ.\\"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Jaad",
+                "url": "https://so.wikipedia.org/wiki/Jaad",
+                "content": "**Jaad** ama **Qaad** sidoo kale loo yaqaano **Miira** waa geed balwad ahaan loo raamsado waa geed caleentiisu ay cagaarantahay xogaa guduud ku jiro, dhererkiisa waxa uu gaaraa 2 ilaa 5 Mitir, waxaana lagacunaa dalal dhawra oo ay kamid yihiin [Soomaaliya](https://so.wikipedia.org/wiki/Soomaaliya), [Djibouti](https://so.wikipedia.org/wiki/Djibouti), [Yaman](https://so.wikipedia.org/wiki/Yaman), [Itoobiya](https://so.wikipedia.org/wiki/Itoobiya), [Kiinya](https://so.wikipedia.org/wiki/Kiinya) iyo dalal kale oo badan. Geedkaan asal ahaan badidiisa waxa uu kabaxaa dalalka Itoobiya, Yamaniyo Kenya, waxa uuna leeyahay noocyo badan waxana uu aad ugu faafay oo uu saamayn wayn ku yeeshay wadanka Soomaaliya so si aad ah looga cuno. Dadka qaadka cuna aad ayay u amaanaan laakiin dhakhaatiirtu waxay ku sheegaan in uu caafimaadka wax u dhimi karo."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Al-Hadi Yahya",
+                "url": "https://en.wikipedia.org/wiki/Al-Hadi_Yahya",
+                "content": "**Al-Hadi Yahya** was an [imam](https://en.wikipedia.org/wiki/Imam) of part of the [Zaidi](https://en.wikipedia.org/wiki/Zaidiyyah) state in [Yemen](https://en.wikipedia.org/wiki/Yemen). He ruled from 1217 to 1239, partly in rivalry with a contender. Najm ad-Din Yahya bin Muhsin was a seventh-generation descendant of imam [al-Mukhtar al-Qasim](https://en.wikipedia.org/wiki/Al-Mukhtar_al-Qasim) (d. 956). [\\[1\\]](https://en.wikipedia.org/wiki/Al-Hadi_Yahya#cite_note-1) The old imam [al-Mansur Abdallah](https://en.wikipedia.org/wiki/Al-Mansur_Abdallah) died in 1217 in [Kawkaban](https://en.wikipedia.org/wiki/Kawkaban) after many years of inconclusive struggles against the [Ayyubids](https://en.wikipedia.org/wiki/Ayyubids), who established a sub-branch in Yemen in 1173. After the demise of al-Mansur, the loyalties of the Zaidi community were split. People in the traditional centre of the Zaidi polity, [Sa'dah](https://en.wikipedia.org/wiki/Sa%27dah), accepted Najm ad-Din Yahya as imam under the name al-Hadi Yahya."
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "system_fingerprint": "fp_de235176ee",
+    "usage": {
+      "prompt_tokens": 1802,
+      "completion_tokens": 205,
+      "total_tokens": 2007,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

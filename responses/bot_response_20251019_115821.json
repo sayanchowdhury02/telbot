@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-10-19T11:58:21.888428",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 22,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760855301,
+      "text": "🤖 AI Response:\n\nThere seems to be a mix-up; the name \"Jainul Hasan\" does not appear directly in the sources provided. However, there are profiles for individuals with somewhat similar names:\n- **Syed Ainul Hasan** is a scholar from Allahabad, Uttar Pradesh and is affiliated with educational institutions like Jawaharlal Nehru University. More details can be found in his [Wikipedia article](https://en.wikipedia.org/wiki/Syed_Ainul_Hasan).\n- **P. Jainulabdeen** is an Islamic scholar and preacher, who has been active in Tamil Nadu, India, involving himself with organizations like Tamil Nadu Muslim Munnetra Kazhagham and Tamil Nadu Thowheed Jamath. You can read more about him on his [Wikipedia page](https://en.wikipedia.org/wiki/P._Jainulabdeen).\n\nPlease clarify if you're looking for information on one of these individuals or someone else specifically named Jainul Hasan.\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 2175 prompt tokens, 195 completion tokens, 2370 total tokens\n\n⏰ Generated at: 2025-10-19 11:58:19",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 393,
+          "length": 46,
+          "type": "url"
+        },
+        {
+          "offset": 705,
+          "length": 45,
+          "type": "url"
+        },
+        {
+          "offset": 884,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 913,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 984,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "https://en.wikipedia.org/wiki/Syed_Ainul_Hasan"
+      }
+    }
+  }
+}

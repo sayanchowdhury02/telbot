@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-10-19T11:57:32.495117",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "id": "gen-1760855245-ydkxz5u6vJvmjgFxY9r9",
+    "provider": "OpenAI",
+    "model": "openai/gpt-4-turbo",
+    "object": "chat.completion",
+    "created": 1760855247,
+    "choices": [
+      {
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Sayan Chowdhury appears prominently as a software engineer and open source enthusiast based on the details from his professional profiles:\n\n1. [Sayan Chowdhury](http://sayanchowdhury.github.io/) - He describes himself as a Pythonista passionate about building things using Python and Django. He enjoys reading novels, photography, and gaming in his spare time. Sayan is also an intern at HackerEarth.\n\n2. [Sayan Chowdhury's Website](https://yudocaa.in/) - Currently, he is working at Microsoft, specifically with the team responsible for developing Flatcar Container Linux. His skills include Python, Go, Django, Flask, AWS, Ansible, Terraform, JavaScript, CSS, webpack, and git, emphasizing his technical versatility. He also engages in various activities like traveling, photography, sports, cooking, gaming, doodling, and swimming.\n\nThese profiles provide a good sense of Sayan Chowdhury's professional background, technical skills, personal interests, and current occupation.",
+          "refusal": null,
+          "reasoning": null,
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Shayan Chowdhury Arnob - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Shayan_Chowdhury_Arnob",
+                "content": "**Shayan Chowdhury Arnob** (born 27 January 1978) is a Bangladeshi singer-songwriter, musician, painter, filmmaker, animator and producer. Arnob was the founding member of the [indie folk](https://en.wikipedia.org/wiki/Indie_folk) band [_Bangla_](https://en.wikipedia.org/wiki/Bangla_(band)) which later went hiatus for internal reasons. [\\[1\\]](https://en.wikipedia.org/wiki/Shayan_Chowdhury_Arnob#cite_note-1) Arnob continued performing with some of the band members as _**Arnob and Friends. **_ Arnob gained nationwide recognition as a solo artist for his title track _[She Je Boshe Ache](https://en.wikipedia.org/wiki/She_Je_Boshe_Ache)_ for the 2004 TV drama _Offbeat_. [\\[2\\]](https://en.wikipedia.org/wiki/Shayan_Chowdhury_Arnob#cite_note-Shazu2-2) The song also appeared in his first solo album _[Chaina Bhabish](https://en.wikipedia.org/wiki/Chaina_Bhabish),_ released in 2005."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Sayan Chowdhury",
+                "url": "http://sayanchowdhury.github.io/",
+                "content": "- **e-mail** : [sayan\\[AT\\]hackerearth\\[DOT\\]com](mailto:sayan.chowdhury2012@gmail.com) - **Primary blog** : [http://sayanchowdhury.dgplug.org](http://sayanchowdhury.dgplug.org) - **Secondary blog** : [http://fosswithme.wordpress.com](http://fosswithme.wordpress.com) I am a Pythonista and an open source enthusiast/hacker. I like to build up things using Python and Django. When I am not coding, I can be found reading novels, doing photography, playing with colors or playing Counter Strike. The journey to awesomeness this summer is yet to start, but I have already started to feel the heat. - **Intern at HackerEarth, January 2013 - Present** It's an awesome experience to work as an intern at HackerEarth."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Sayan Chowdhury's Website",
+                "url": "https://yudocaa.in/",
+                "content": "I work as a Software Engineer at Microsoft, currently working with the team building Flatcar Container Linux. \\[\" [gmail@yudocaa.in](mailto:gmail@yudocaa.in)\", \" [LinkedIn](https://www.linkedin.com/in/yudocaa)\", \" [github](https://github.com/sayanchowdhury)\"\\] \\[\"travelling\", \"photography\", \"sports\", \"cooking\", \"gaming\", \"doodling\", \"swimming\"\\] \\[\"Python\", \"Go\", \"Django\", \"Flask\", \"AWS\", \"Ansible\", \"Terraform\", \"JavaScript\", \"CSS\", \"webpack\", \"git\"\\] ## Contact me![gmail@yudocaa.in](mailto:gmail@yudocaa.in)[twitter](https://www.twitter.com/yudocaa)[github](https://github.com/sayanchowdhury)[facebook](https://facebook.com/yudocaa)"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Sayan Dey – Creative Web Developer",
+                "url": "https://sayandey.dev/",
+                "content": "Skip to content Developer Experience at Matrix Media A self taught enthusiastic web developer from Kolkata. Who loves modern web technology, web stuff creation, and interactive coding layouts. Featured Posts Read all posts GitHub Projects See all projects Life Journey 2023 Check Joined Matrix Media Solutions Pvt. Ltd. 🥳 I joined Matrix Media as a Senior Web Developer. I have been working in this role since May 2023 and I am responsible for the development and maintenance of websites and web applications. 2022 Check Built and Deploy sayandey.dev 🌐 Built and Deploy Open-Source Portfolio with Next.js, Tailwind CSS, Prisma ORM, PlanetScale, Sanity.io, and Vercel."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "About – Sayan Dey",
+                "url": "https://sayandey.dev/about",
+                "content": "I'm Sayan Dey, a self-taught passionate Web Developer from Kolkata, India. Currently working at Matrix Media as Web Developer. I've been building stuff on the web that are responsive, fast, easy to use, and built with best practices. The main area of my expertise is building small and medium web apps, custom plugins, features, animations, and interactive coding layouts. Hey, I'm Sayan. I'm the Sr. Web Developer at Matrix Media, where my team helps businesses build the web faster. Sayan Dey graduated from Indira Gandhi National Open University with a B.Sc in Computer Science."
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "system_fingerprint": "fp_de235176ee",
+    "usage": {
+      "prompt_tokens": 1651,
+      "completion_tokens": 206,
+      "total_tokens": 1857,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

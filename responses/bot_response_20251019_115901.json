@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-10-19T11:59:01.072562",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 24,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760855340,
+      "text": "🤖 AI Response:\n\nMohit Goyani is a software engineer at Samsung R&D Delhi, where he works on advanced motion detection systems using WiFi Channel State Information (CSI). His expertise lies in adapting CSI-based algorithms for deployment on low-computation platforms such as TizenRT, ensuring efficient performance under resource constraints. He also integrates deep learning models into embedded devices for real-time motion detection, showcasing his proficiency in edge AI, wireless sensing, and IoT technologies. For more details, visit his [LinkedIn profile](https://in.linkedin.com/in/mohit-goyani-904750202).\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 2459 prompt tokens, 115 completion tokens, 2574 total tokens\n\n⏰ Generated at: 2025-10-19 11:58:59",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 563,
+          "length": 49,
+          "type": "url"
+        },
+        {
+          "offset": 619,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 648,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 719,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "https://in.linkedin.com/in/mohit-goyani-904750202"
+      }
+    }
+  }
+}

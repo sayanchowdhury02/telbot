@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-10-19T12:02:37.930390",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "id": "gen-1760855549-DH2fX4n5wdljsvegB4H4",
+    "provider": "OpenAI",
+    "model": "openai/gpt-4-turbo",
+    "object": "chat.completion",
+    "created": 1760855552,
+    "choices": [
+      {
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "It appears you are inquiring about an individual named Sujayan Samanta. Unfortunately, the information provided in the search results does not include a person with this exact name. However, there is a profile for \"Sujay Samanta\" with professional details related to his career in software engineering and various business sectors.\n\nHere's a summary of [Sujay Samanta's professional profile](https://in.linkedin.com/in/sujay-samanta):\n\n- **Current Role**: Senior Software Engineer at [HashiCorp](https://www.linkedin.com/company/hashicorp)\n- **Previous Roles**: Held senior engineering positions at Gojek, MakeMyTrip, and Paytm. Started his career at Tata Consultancy Services with progressive roles.\n- **Education**: Earned a Bachelor of Engineering (B.E.) in Instrumentation Engineering from University Institute of Technology, The University of Burdwan.\n\nIf you need information about another individual or further details about Sujay Samanta, please provide additional information or specify the request.",
+          "refusal": null,
+          "reasoning": null,
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Sujay Samanta - Building Terraform Cloud | Ex: Gojek | MakeMyTrip",
+                "url": "https://in.linkedin.com/in/sujay-samanta",
+                "content": "Building Terraform Cloud | Ex: Gojek | MakeMyTrip | Paytm ### Senior Software Engineer at [HashiCorp](https://www.linkedin.com/company/hashicorp) API Developer, Cloud Developer and Designer, Java Developer - ### Senior Software Engineer at [HashiCorp](https://www.linkedin.com/company/hashicorp) - ### Senior Software Engineer at [MakeMyTrip](https://www.linkedin.com/company/makemytrip.com) - ### Senior Software Engineer at [Paytm](https://www.linkedin.com/company/paytm) - ### System Engineer at [Tata Consultancy Services](https://www.linkedin.com/company/tata-consultancy-services) - ### Assitant System Engineer at [Tata Consultancy Services](https://www.linkedin.com/company/tata-consultancy-services) - ### Assistant System Engineer Trainee at [Tata Consultancy Services](https://www.linkedin.com/company/tata-consultancy-services) - ### Bachelor of Engineering (B.E.) || Instrumentation Engineering at [University Institute of Technology, The University of Burdwan](https://www.linkedin.com/school/uitbu/)"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Academic Profile of Prof. Sujan Krishna Samanta",
+                "url": "https://nsec.ac.in/fps/faculty.php?id=58",
+                "content": "[Applied Electronics & Instrumentation Engg](https://nsec.ac.in/page.php?id=151) [Artificial Intelligence & Machine Learning](https://nsec.ac.in/page.php?id=628) [Basic Engineering Sciences](https://nsec.ac.in/page.php?id=157) [Bio-medical Engineering](https://nsec.ac.in/page.php?id=154) [Civil Engineering](https://nsec.ac.in/page.php?id=470) [Computer Science & Engineering](https://nsec.ac.in/page.php?id=142) [Computer Science & Business Systems](https://nsec.ac.in/page.php?id=590) [Electrical Engineering](https://nsec.ac.in/page.php?id=139) [Electronics & Communication Engineering](https://nsec.ac.in/page.php?id=148) [Information Technology](https://nsec.ac.in/page.php?id=147) [Mechanical Engineering](https://nsec.ac.in/page.php?id=423) [Management](https://nsec.ac.in/page.php?id=408) [Applied Electronics & Instrumentation Engg](https://nsec.ac.in/page.php?id=151) [Artificial Intelligence & Machine Learning](https://nsec.ac.in/page.php?id=628) [Bio-medical Engineering](https://nsec.ac.in/page.php?id=154) [Civil Engineering](https://nsec.ac.in/page.php?id=470) [Computer Science & Engineering](https://nsec.ac.in/page.php?id=142) [Computer Science & Business Systems](https://nsec.ac.in/page.php?id=590) [Electrical Engineering](https://nsec.ac.in/page.php?id=139) [Electronics & Communication Engineering](https://nsec.ac.in/page.php?id=148) [Information Technology](https://nsec.ac.in/page.php?id=147) [Mechanical Engineering](https://nsec.ac.in/page.php?id=423) [Management](https://nsec.ac.in/page.php?id=408) [Basic Engineering Sciences](https://nsec.ac.in/page.php?id=157)"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Sujay M. B.",
+                "url": "https://sujaybajracharya.me/",
+                "content": "A method for goal-directed cloth manipulation, a challenging task due to the deformability of cloth. The key insight of this work is that optical flow, a technique normally used for motion estimation in video, can also provide an effective representation for corresponding cloth poses across observation and goal images. We introduce FabricFlowNet (FFN), a cloth manipulation policy that leverages flow as both an input and as an action representation to improve performance. FabricFlowNet also elegantly switches between dual-arm and single-arm actions based on the desired goal. FabricFlowNet significantly outperforms state-of-the-art model-free and model-based cloth manipulation policies."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Sujan Dutta",
+                "url": "https://sujandutta.com/",
+                "content": "Hello, people from the future! I am Sujan, a PhD student at RIT in Computing and Information Sciences. My research is dedicated to extracting social insights through NLP tools and developing reliable AI systems. My work has been recognized at top AI conferences, including IJCAI and EMNLP. Beyond academia, my role as an educational content creator at _[Normalized Nerd](https://www.youtube.com/Normalizednerd)_ allows me to share my knowledge in machine learning and data science, impacting a global audience of over 100,000 subscribers. - [Our work on estimating annotator reliability through In-Context learning will appear at AAAI 2025 (main track)."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "sujay sanan",
+                "url": "https://www.sujaysanan.com/",
+                "content": "[0](https://www.sujaysanan.com/cart)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/f93c20c8-e2b9-4a82-bce7-5dc392f8a112/C0028.gif?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/c806387b-f116-4ddc-8692-6c35e6309c26/201102_279.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/1708514673892-HFT5EOSOVEDU05AYQF3U/IMG_6123.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/a93dce83-4b8f-4310-8f02-33945d9ac8d4/feral+leaf+edited+SS.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/ade61c7a-250a-4cfb-9aa3-0f88cdb2c838/SujaySpinStreet-+%28122%29.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/1708513841212-PI9LBODJNV2C6SLG8W80/_DSC3703.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/3d108703-5822-4b36-936e-589597902b32/IMG_6304.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/2ffa5dc7-c1df-4108-a967-c13d0373ab55/201102_995.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/2846c697-9005-4bfc-835f-e37e92e50638/SujaySpinStreet-+%2811%29.jpg?format=2500w)\n\nSlide 1Slide 1 (current slide)Slide 2Slide 2 (current slide)Slide 3Slide 3 (current slide)Slide 4Slide 4 (current slide)Slide 5Slide 5 (current slide)Slide 6Slide 6 (current slide)Slide 7Slide 7 (current slide)Slide 8Slide 8 (current slide)Slide 9Slide 9 (current slide)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/f93c20c8-e2b9-4a82-bce7-5dc392f8a112/C0028.gif?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/c806387b-f116-4ddc-8692-6c35e6309c26/201102_279.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/1708514673892-HFT5EOSOVEDU05AYQF3U/IMG_6123.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/a93dce83-4b8f-4310-8f02-33945d9ac8d4/feral+leaf+edited+SS.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/ade61c7a-250a-4cfb-9aa3-0f88cdb2c838/SujaySpinStreet-+%28122%29.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/1708513841212-PI9LBODJNV2C6SLG8W80/_DSC3703.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/3d108703-5822-4b36-936e-589597902b32/IMG_6304.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/2ffa5dc7-c1df-4108-a967-c13d0373ab55/201102_995.jpg?format=2500w)\n\n![](https://images.squarespace-cdn.com/content/v1/65b9f5b23f3e3d4a567f150c/2846c697-9005-4bfc-835f-e37e92e50638/SujaySpinStreet-+%2811%29.jpg?format=2500w)"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "system_fingerprint": "fp_de235176ee",
+    "usage": {
+      "prompt_tokens": 3132,
+      "completion_tokens": 207,
+      "total_tokens": 3339,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

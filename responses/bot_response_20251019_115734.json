@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-10-19T11:57:34.550041",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 20,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760855254,
+      "text": "🤖 AI Response:\n\nSayan Chowdhury appears prominently as a software engineer and open source enthusiast based on the details from his professional profiles:\n\n1. [Sayan Chowdhury](http://sayanchowdhury.github.io/) - He describes himself as a Pythonista passionate about building things using Python and Django. He enjoys reading novels, photography, and gaming in his spare time. Sayan is also an intern at HackerEarth.\n\n2. [Sayan Chowdhury's Website](https://yudocaa.in/) - Currently, he is working at Microsoft, specifically with the team responsible for developing Flatcar Container Linux. His skills include Python, Go, Django, Flask, AWS, Ansible, Terraform, JavaScript, CSS, webpack, and git, emphasizing his technical versatility. He also engages in various activities like traveling, photography, sports, cooking, gaming, doodling, and swimming.\n\nThese profiles provide a good sense of Sayan Chowdhury's professional background, technical skills, personal interests, and current occupation.\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 1651 prompt tokens, 206 completion tokens, 1857 total tokens\n\n⏰ Generated at: 2025-10-19 11:57:32",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 178,
+          "length": 32,
+          "type": "url"
+        },
+        {
+          "offset": 450,
+          "length": 19,
+          "type": "url"
+        },
+        {
+          "offset": 1001,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1030,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1101,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "http://sayanchowdhury.github.io/"
+      }
+    }
+  }
+}

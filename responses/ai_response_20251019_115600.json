@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-10-19T11:56:00.325057",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "id": "gen-1760855152-KMf8zYXRl7yB0F7rsIec",
+    "provider": "OpenAI",
+    "model": "openai/gpt-4-turbo",
+    "object": "chat.completion",
+    "created": 1760855153,
+    "choices": [
+      {
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "It appears that there might be some confusion or a mix-up in your query. Based on the details you provided (\"lavanya gautam from srid\"), it's not clear what specific information you are seeking. Here are the details related to the names and subjects found in the search results:\n\n1. **Lavanya Thiruvali Sunderarajan** is an IT professional with extensive experience in Data Science, Generative AI, Vector DB, Full stack development, Networking, Cybersecurity, and Cloud Computing [linkedin.com](https://linkedin.com/in/lavanya-sunderarajan-199a445).\n\n2. **The Lavanya Banquet Noida** is a top banquet hall located in Gautam Buddha Nagar and could be related if you were looking for event spaces in that region [joonsquare.com](https://www.joonsquare.com/banquet-halls/the-lavanya-banquet-gautam-buddh-nagar).\n\n3. **Sridhar Lagadapati** is the founder of Sirisuns Entertainment, formerly Larsco Entertainment, based in Hyderabad, Telangana, India. The company produces Telugu films and content for television [en.wikipedia.org](https://en.wikipedia.org/wiki/Sridhar_Lagadapati).\n\nIf none of these is what you meant, please provide more details or clarify your query so I can assist you better.",
+          "refusal": null,
+          "reasoning": null,
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Sridhar Lagadapati",
+                "url": "https://en.wikipedia.org/wiki/Sridhar_Lagadapati",
+                "content": "**Sridhar Lagadapati** (born 14 June 1968) is the founder and head of Sirisuns Entertainment (Earlier Larsco Entertainment),[\\[1\\]](https://en.wikipedia.org/wiki/Sridhar_Lagadapati#cite_note-1) a company based in Hyderabad (Telangana, India). Sirisuns produces [Telugu films](https://en.wikipedia.org/wiki/Telugu_film) (under the banner of [Ramalakshmi Cine Creations](https://en.wikipedia.org/wiki/Ramalakshmi_Cine_Creations)) and content for Television. [\\[2\\]](https://en.wikipedia.org/wiki/Sridhar_Lagadapati#cite_note-2) Sridhar’s wife, Sirisha Lagadapati is the co-founder and partner alongside Sridhar in all aspects of Sirisuns. [\\[3\\]](https://en.wikipedia.org/wiki/Sridhar_Lagadapati#cite_note-3) Sridhar Lagadapati was the co-founder of [Lanco Infratech](https://en.wikipedia.org/wiki/Lanco_Infratech) Ltd., along with his brothers [Rajagopal Lagadapati](https://en.wikipedia.org/wiki/Lagadapati_Rajagopal) and Madhusudhan Lagadapati."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Srividya Learning Center - Learn Srividya from Sri Guru Karunamaya",
+                "url": "https://srimeru.org/",
+                "content": "Srividya means auspicious knowledge. These teachings originated thousands of years ago during the golden period of the Vedic age. The principles of Srividya are very relevant to modern times. There is an immense power that lies untapped within every individual. The human body is an offshoot of the universal creative energy or the Divine Mother principle. The science of Srividya helps us realize the all-pervading power of the Universal Mother within whose main quality is supreme love and bliss. By understanding the true self through the teachings of Srividya, life automatically becomes disciplined, and there is freedom from miseries and sorrows."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Ramaniyam",
+                "url": "https://www.ramaniyam.com/residence/sridevi",
+                "content": "\n \n Amenities \n \n \n Generator Backup \n \n \n CCTV \n \n \n Elevators \n \n \n 24/7 Power Backup \n \n \n Lobby \n \n \n Rain Water Harvesting \n \n \n \n \n Availability \n \n \n \n \n Flat No. Floor \n Type \n Area \n Facing \n Layout \n Availability \n \n \n \n \n 9 \n 5 \n 4BHK + 3T \n 2245 \n North \n \n \n Available \n \n \n 10 \n 5 \n 4BHK + 3T \n 2245 \n South \n \n \n Available \n \n \n 4 \n 2 \n 4BHK + 3T \n 2245 \n South \n \n \n Available \n \n \n \n \n \n \n Approvals \n \n \n Planning Permit No: \n OL- PP / NHRB / 0693 / 2024 \n \n \n Date of Permit: \n 2024-11-26 \n \n \n Building Permission No: \n CEBA / WDCN09 / 00591 / 2024 \n \n \n Date of Permit: \n 2024-12-04 \n \n \n TNRERA: \n TN/29/Building/0071/2025 \n \n \n \n \n Let your dreams be our \n next Project!"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "The Lavanya Banquet Noida - Top Banquet Halls in Gautam Buddha Nagar | Joonsquare India",
+                "url": "https://www.joonsquare.com/banquet-halls/the-lavanya-banquet-gautam-buddh-nagar",
+                "content": " Address : The Lavanya Banquet, Eminence Infra Urbtech Matrix Tower B-4, B Block, Block A, Sector 132, Noida, Gautam Buddha Nagar, Uttar Pradesh, India, 201304  Contact Number : 078-35045-363 Share this Business with others:"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Lavanya Thiruvali Sunderarajan - IT Professional with experience in Data Science, Generative AI, Vector DB, Full stack development, Networking, Cybersecurity, Cloud Computing",
+                "url": "https://linkedin.com/in/lavanya-sunderarajan-199a445",
+                "content": " With over two decades of rich experience spanning across Data Science, AI, Cloud Application Development, Cybersecurity and Networking I bring a wealth of knowledge to the table as an EdTech Consultant and seasoned IT professional. As a software engineer, I've honed my skills in various facets of software development, having contributed significantly to both product-based and project-based companies throughout my career.My journey has been deeply rooted in the Software Development Life Cycle (SDLC), where I've embraced Agile methodologies and DevOps practices to deliver robust solutions efficiently."
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "system_fingerprint": "fp_de235176ee",
+    "usage": {
+      "prompt_tokens": 1607,
+      "completion_tokens": 285,
+      "total_tokens": 1892,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-10-19T11:56:31.957306",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 18,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760855191,
+      "text": "🤖 AI Response:\n\nIt seems like you're searching for information on Sambrita Bhattacharya. However, based on the search results, I can provide details about Sambrita Bhattacharyya, who is currently working as an AI LLM Analyst at Innodata Inc. Here's a summary of her professional profile:\n\n- **Current Position**: AI LLM Analyst at Innodata Inc.\n- **Responsibilities**: Engages with AI-driven content, analyzing and generating prompts to train language models, and involved in video encoding projects.\n- **Academic Background**: Trained in English and holds interests in academic research, focusing on fields like Gender and Sexuality, Horror Cinema, Decolonial Queer Poetry, and Intersectional Studies.\n- **Additional Interests**: Has inclinations towards teaching, editing, proofreading, content writing, and creative writing.\n\nYou can find more about her on her [LinkedIn profile](https://in.linkedin.com/in/sambrita-bhattacharyya-8435891ab).\n\nIf this is not the person you're looking for or if you need different details, please clarify your request.\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 2223 prompt tokens, 222 completion tokens, 2445 total tokens\n\n⏰ Generated at: 2025-10-19 11:56:29",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 884,
+          "length": 59,
+          "type": "url"
+        },
+        {
+          "offset": 1059,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1088,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1159,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "https://in.linkedin.com/in/sambrita-bhattacharyya-8435891ab"
+      }
+    }
+  }
+}

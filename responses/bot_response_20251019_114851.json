@@ -1,0 +1,57 @@
+{
+  "timestamp": "2025-10-19T11:48:51.496748",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 6,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760854731,
+      "text": "📊 Character Count Analysis\n\n📝 Your message: hello\n\n🔢 Character count: 5\n📖 Word count: 1\n📄 Line count: 1\n\n⏰ Analyzed at: 2025-10-19 11:48:50",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 24,
+          "type": "bold"
+        },
+        {
+          "offset": 32,
+          "length": 13,
+          "type": "bold"
+        },
+        {
+          "offset": 56,
+          "length": 16,
+          "type": "bold"
+        },
+        {
+          "offset": 78,
+          "length": 11,
+          "type": "bold"
+        },
+        {
+          "offset": 95,
+          "length": 11,
+          "type": "bold"
+        },
+        {
+          "offset": 112,
+          "length": 32,
+          "type": "italic"
+        }
+      ]
+    }
+  }
+}

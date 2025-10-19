@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-10-19T11:55:11.788736",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 14,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760855111,
+      "text": "🤖 AI Response:\n\nI couldn't find any specific information about a person named Lavanya Gautam associated with the YMCA or CRIS in the provided search results. However, you can find information about Christopher Gautam Hota and his involvement with the YMCA [here](https://www.bnymca.org/news/finding-hope-community-y-story-christopher-topher-gautam-hota). If you meant someone else or have other queries, feel free to let me know and I'll do my best to help!\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 1923 prompt tokens, 102 completion tokens, 2025 total tokens\n\n⏰ Generated at: 2025-10-19 11:55:09",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 264,
+          "length": 89,
+          "type": "url"
+        },
+        {
+          "offset": 463,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 492,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 563,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "https://www.bnymca.org/news/finding-hope-community-y-story-christopher-topher-gautam-hota"
+      }
+    }
+  }
+}

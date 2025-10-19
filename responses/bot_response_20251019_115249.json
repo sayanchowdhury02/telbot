@@ -1,0 +1,70 @@
+{
+  "timestamp": "2025-10-19T11:52:49.880215",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 10,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760854969,
+      "text": "🤖 AI Response:\n\nThe cryptocurrency market is experiencing a downturn today due to a combination of factors:\n\n1. **Expectations Against Reality**: As highlighted in [coincentral.com](https://coincentral.com/why-is-the-crypto-market-down-today-3/), the market reacted negatively when President Trump's announcement did not include expanded tariffs against China as had been expected. This led to uncertainty and selling off of cryptocurrencies.\n\n2. **Bitcoin Miner Activity**: There has been significant activity from bitcoin miners, who deposited an unusually high volume of Bitcoin (51,000 BTC) to exchanges within seven days, often a precursor to selling, which places downward pressure on prices.\n\n3. **Market Response to Gold's Gains**: Gold is consistently reaching new highs, which may be drawing investment away from cryptocurrencies like Bitcoin. This shift can result in reduced demand for crypto as investors might be seeing gold as a safer or more profitable haven.\n\n4. **Large Bitcoin Sale by a Notable Whale**: A large investor, referred to as the “Trump Insider”, deposited approximately $222 million worth of Bitcoin to Coinbase, suggesting a big sell-off which can influence overall market sentiment and prices.\n\nThese factors combined are causing a decrease in cryptocurrency valuations across the board, affecting not just Bitcoin but also major altcoins, contributing to an overall market cap decline as detailed in [decrypt.co](https://decrypt.co/344735/bitcoins-plunge-below-105000-sends-crypto-market-cap-to-lowest-level-since-july).\n\nThe situation is exacerbated by investor sentiment, which tends to be sensitive to sudden large movements by key players in the market and policy changes or announcements that could affect the financial markets globally.\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 1810 prompt tokens, 337 completion tokens, 2147 total tokens\n\n⏰ Generated at: 2025-10-19 11:52:47",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 166,
+          "length": 15,
+          "type": "url"
+        },
+        {
+          "offset": 183,
+          "length": 62,
+          "type": "url"
+        },
+        {
+          "offset": 1436,
+          "length": 10,
+          "type": "url"
+        },
+        {
+          "offset": 1448,
+          "length": 105,
+          "type": "url"
+        },
+        {
+          "offset": 1782,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1811,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1882,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "https://coincentral.com/why-is-the-crypto-market-down-today-3/"
+      }
+    }
+  }
+}

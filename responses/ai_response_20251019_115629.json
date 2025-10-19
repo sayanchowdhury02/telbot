@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-10-19T11:56:29.382403",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "id": "gen-1760855182-f7nQEShferaKBUZGrGF3",
+    "provider": "OpenAI",
+    "model": "openai/gpt-4-turbo",
+    "object": "chat.completion",
+    "created": 1760855183,
+    "choices": [
+      {
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "It seems like you're searching for information on Sambrita Bhattacharya. However, based on the search results, I can provide details about Sambrita Bhattacharyya, who is currently working as an AI LLM Analyst at Innodata Inc. Here's a summary of her professional profile:\n\n- **Current Position**: AI LLM Analyst at Innodata Inc.\n- **Responsibilities**: Engages with AI-driven content, analyzing and generating prompts to train language models, and involved in video encoding projects.\n- **Academic Background**: Trained in English and holds interests in academic research, focusing on fields like Gender and Sexuality, Horror Cinema, Decolonial Queer Poetry, and Intersectional Studies.\n- **Additional Interests**: Has inclinations towards teaching, editing, proofreading, content writing, and creative writing.\n\nYou can find more about her on her [LinkedIn profile](https://in.linkedin.com/in/sambrita-bhattacharyya-8435891ab).\n\nIf this is not the person you're looking for or if you need different details, please clarify your request.",
+          "refusal": null,
+          "reasoning": null,
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Sambrita Bhattacharyya - Innodata Inc. - LinkedIn",
+                "url": "https://in.linkedin.com/in/sambrita-bhattacharyya-8435891ab",
+                "content": "I am currently working as an AI LLM Analyst at Innodata Inc where I engage with AI driven content and analyse, edit and generate prompts to train the language model. I have also been involved with video encoding projects. Trained in Academia with an English major, I'm a multilingual poet, content writer and an editor looking for experience in the creative and editorial industry. My research interests are in academic research-writing ,especially in the fields of Gender and Sexuality, Horror Cinema, Decolonial Queer Poetry and Intersectionial Studies.In addition to my interests in academia, I also have an inclination towards teaching, editing, proofreading, content writing and creative writing."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "‪Samadrita Bhattacharyya, PhD‬ - ‪Google Scholar‬",
+                "url": "https://scholar.google.com/citations?user=M0ChHmUAAAAJ&hl=en",
+                "content": "| [Global chromatin landscapes identify candidate noncoding modifiers of cardiac rhythm](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M0ChHmUAAAAJ&citation_for_view=M0ChHmUAAAAJ:UebtZRa9Y70C) S Bhattacharyya, RK Kollipara, G Orquera-Tornakian, S Goetsch, ... The Journal of Clinical Investigation 133 (3), 2023 | [3](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7739998163599645807) | 2023 | | [Accurate Classification of Cardiomyopathy Diagnosis by Chromatin Accessibility](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M0ChHmUAAAAJ&citation_for_view=M0ChHmUAAAAJ:Se3iqnhoufwC) GCHNVM \\*Samadrita Bhattacharyya, \\*Jialei Duan, Ryan J. Vela, Minoti Bhakta ... CIRCULATION 146 (Issue 11), 878–881, 2022 | [2](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10472390151102351325) | 2022 | | [Formation and importance of biofilm](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M0ChHmUAAAAJ&citation_for_view=M0ChHmUAAAAJ:zYLM7Y9cAGgC) AR Choudhury, M Chakraborty, S Bhattacharya EVERYMAN’S SCIENCE, 298, 2013 | [1](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1740764160359034187) | 2013 |"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Home",
+                "url": "https://www.sambrit.com/",
+                "content": "Search this site\n\nSkip to main content\n\nSkip to navigation\n\n# Sambrit Adhikari\n\nGoogle Sites\n\nReport abuse\n\nPage details\n\nPage updated\n\nGoogle Sites\n\nReport abuse"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "SAYAMBRITA MUKHERJEE",
+                "url": "https://bracbristolrefugeeartistscollective.weebly.com/sayambrita-mukherjee.html",
+                "content": " Sayambrita Mukherjee Sayambrita Mukherjee is a mixed media Community Artist and workshop facilitator, whose work is based on wellbeing. Born in India and having lived in Hong Kong before moving to Bristol, she finds a deep interest in world cultures and art forms. Her creative process is aimed to encourage people towards a shared path and to strengthen a sense of togetherness. In her other roles, Sayambrita works with various charities in Bristol and Bath,rooted in mental and physical health. She also ran several online creative sessions during the lockdown phase, connecting people and reducing isolation ."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "YA Fantasy | Samantha Britt Books",
+                "url": "https://www.samanthabrittbooks.com/",
+                "content": "top of page\n\n![](https://static.wixstatic.com/media/04ea6c_2512697aac844a6f945f28146cc6b137~mv2.jpg/v1/fit/w_480,h_720,q_90/04ea6c_2512697aac844a6f945f28146cc6b137~mv2.jpg)\n\n![](https://static.wixstatic.com/media/04ea6c_5f4f6813768e4f26a24c1500414e4e25~mv2.jpg/v1/fit/w_480,h_720,q_90/04ea6c_5f4f6813768e4f26a24c1500414e4e25~mv2.jpg)\n\n![](https://static.wixstatic.com/media/04ea6c_575613bc67ba46a89224cd1ccde0c797~mv2.jpg/v1/fit/w_480,h_720,q_90/04ea6c_575613bc67ba46a89224cd1ccde0c797~mv2.jpg)\n\n![](https://static.wixstatic.com/media/04ea6c_db45f24b758844afb0aff30bb05f3e3d~mv2.jpg/v1/fit/w_480,h_720,q_90/04ea6c_db45f24b758844afb0aff30bb05f3e3d~mv2.jpg)\n\n[![](https://static.wixstatic.com/media/04ea6c_39d3c29ab5a64fbd9a99e5a577635155~mv2.jpg/v1/fit/w_480,h_768,q_90/04ea6c_39d3c29ab5a64fbd9a99e5a577635155~mv2.jpg)](https://www.amazon.com/gp/product/B07GKGXJBH/)\n\n![](https://static.wixstatic.com/media/04ea6c_93ddb5ec5c8c4a89b8fa7f0f11ac6e51~mv2.jpg/v1/fit/w_480,h_720,q_90/04ea6c_93ddb5ec5c8c4a89b8fa7f0f11ac6e51~mv2.jpg)\n\n![](https://static.wixstatic.com/media/04ea6c_554b62bdd8914971a6c7a8ccc457aa24~mv2.jpg/v1/fit/w_480,h_730,q_90/04ea6c_554b62bdd8914971a6c7a8ccc457aa24~mv2.jpg)\n\nHome: Pro Gallery\n\nHome: HTML Embed\n\nbottom of page"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "system_fingerprint": "fp_de235176ee",
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 222,
+      "total_tokens": 2445,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

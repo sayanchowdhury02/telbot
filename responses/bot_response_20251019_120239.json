@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-10-19T12:02:39.480004",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 26,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760855559,
+      "text": "🤖 AI Response:\n\nIt appears you are inquiring about an individual named Sujayan Samanta. Unfortunately, the information provided in the search results does not include a person with this exact name. However, there is a profile for \"Sujay Samanta\" with professional details related to his career in software engineering and various business sectors.\n\nHere's a summary of [Sujay Samanta's professional profile](https://in.linkedin.com/in/sujay-samanta):\n\n- **Current Role**: Senior Software Engineer at [HashiCorp](https://www.linkedin.com/company/hashicorp)\n- **Previous Roles**: Held senior engineering positions at Gojek, MakeMyTrip, and Paytm. Started his career at Tata Consultancy Services with progressive roles.\n- **Education**: Earned a Bachelor of Engineering (B.E.) in Instrumentation Engineering from University Institute of Technology, The University of Burdwan.\n\nIf you need information about another individual or further details about Sujay Samanta, please provide additional information or specify the request.\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 3132 prompt tokens, 207 completion tokens, 3339 total tokens\n\n⏰ Generated at: 2025-10-19 12:02:37",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 409,
+          "length": 40,
+          "type": "url"
+        },
+        {
+          "offset": 513,
+          "length": 42,
+          "type": "url"
+        },
+        {
+          "offset": 1030,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1059,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1130,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "https://in.linkedin.com/in/sujay-samanta"
+      }
+    }
+  }
+}

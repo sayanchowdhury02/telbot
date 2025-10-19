@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-10-19T11:58:19.957209",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "id": "gen-1760855293-vZXv3osMqwApvjYqhVX1",
+    "provider": "OpenAI",
+    "model": "openai/gpt-4-turbo",
+    "object": "chat.completion",
+    "created": 1760855295,
+    "choices": [
+      {
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "There seems to be a mix-up; the name \"Jainul Hasan\" does not appear directly in the sources provided. However, there are profiles for individuals with somewhat similar names:\n- **Syed Ainul Hasan** is a scholar from Allahabad, Uttar Pradesh and is affiliated with educational institutions like Jawaharlal Nehru University. More details can be found in his [Wikipedia article](https://en.wikipedia.org/wiki/Syed_Ainul_Hasan).\n- **P. Jainulabdeen** is an Islamic scholar and preacher, who has been active in Tamil Nadu, India, involving himself with organizations like Tamil Nadu Muslim Munnetra Kazhagham and Tamil Nadu Thowheed Jamath. You can read more about him on his [Wikipedia page](https://en.wikipedia.org/wiki/P._Jainulabdeen).\n\nPlease clarify if you're looking for information on one of these individuals or someone else specifically named Jainul Hasan.",
+          "refusal": null,
+          "reasoning": null,
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Syed Ainul Hasan",
+                "url": "https://en.wikipedia.org/wiki/Syed_Ainul_Hasan",
+                "content": "| ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Ambox_rewrite.svg/80px-Ambox_rewrite.svg.png) | This article **may be in need of reorganization to comply with Wikipedia's [layout guidelines](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Layout)**. Please help by [editing the article](https://en.wikipedia.org/w/index.php?title=Syed_Ainul_Hasan&action=edit) to make improvements to the overall structure._(April 2016)__([Learn how and when to remove this message](https://en.wikipedia.org/wiki/Help:Maintenance_template_removal))_ | | [![](https://upload.wikimedia.org/wikipedia/commons/7/70/Sahasan1.jpg)](https://en.wikipedia.org/wiki/File:Sahasan1.jpg) Professor Syed Ainul Hasan | | Born | (1957-02-15) 15 February 1957 (age 67) [Allahabad](https://en.wikipedia.org/wiki/Allahabad), [Uttar Pradesh](https://en.wikipedia.org/wiki/Uttar_Pradesh) | | Education | [PhD](https://en.wikipedia.org/wiki/PhD), [Master of Arts](https://en.wikipedia.org/wiki/Master_of_Arts), [Bachelor of Arts](https://en.wikipedia.org/wiki/Bachelor_of_Arts) | | Alma mater | [Jawaharlal Nehru University](https://en.wikipedia.org/wiki/Jawaharlal_Nehru_University) [Allahabad University](https://en.wikipedia.org/wiki/Allahabad_University) |"
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "P. Jainulabdeen",
+                "url": "https://en.wikipedia.org/wiki/P._Jainulabdeen",
+                "content": "**P. Jainulabideen,** also known as **PJ** is an Islamic scholar, teacher and preacher, primarily in the [Tamil](https://en.wikipedia.org/wiki/Tamil_language) language and also co-founder of [Tamil Nadu Muslim Munnetra Kazagham](https://en.wikipedia.org/wiki/Tamil_Nadu_Muslim_Munnetra_Kazagham) in 1995. After the political stand of [Tamil Nadu Muslim Munnetra Kazhagam](https://en.wikipedia.org/wiki/Tamil_Nadu_Muslim_Munnetra_Kazagham) he walked out from [TMMK](https://en.wikipedia.org/wiki/Tamil_Nadu_Muslim_Munnetra_Kazagham) and started an Islamic non-profit organization, [Tamil Nadu Thowheed Jamath](https://en.wikipedia.org/wiki/Tamil_Nadu_Thowheed_Jamath). [\\[1\\]](https://en.wikipedia.org/wiki/P._Jainulabdeen#cite_note-1)[\\[2\\]](https://en.wikipedia.org/wiki/P._Jainulabdeen#cite_note-2) He is one of the Pioneers in the region who advocated that [Quran](https://en.wikipedia.org/wiki/Quran) and [Sunnah](https://en.wikipedia.org/wiki/Sunnah) (Authentic Hadith) as the sole sources of religious authority and oppose everything introduced in Islam after the earliest times."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Hasanain Juaini",
+                "url": "https://id.wikipedia.org/wiki/Hasanain_Juaini",
+                "content": " Dari Wikipedia bahasa Indonesia, ensiklopedia bebas  Hasanain Juaini Lahir 17 Agustus 1964 (umur 61) Narmada, Lombok Barat, Nusa Tenggara Barat, Indonesia Almamater Lembaga Ilmu Pengetahuan Islam dan Arab Universitas Mataram Dikenal atas Peraih Ramon Magsaysay Award (2011) (2011) Ramon Magsaysay Award  Hasanain Juaini, Lc., M.H. (lahir 17 Agustus 1964) adalah seorang Tuan Guru terkemuka, Pimpinan Pondok Pesantren Nurul Haramain, Kota Narmada, Lombok Barat, NTB. Ia mendapat penghargaan Ramon Magsaysay Award (Nobel versi Asia) tahun 2011 karena kiprahnya yang luar biasa dalam bidang pembangunan pesantren peduli lingkungan, pemberdayaan perempuan dan toleransi antar umat beragama."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Hasanain - Hasanain Institute",
+                "url": "https://hasanain.org/",
+                "content": " Hasanain Institute aspires to nurture a vibrant Islamic community that embodies the spirit of Prophet Muhammad’s (ﷺ) Medina, characterized by unwavering loyalty and submission to Allah, coupled with profound love and respect for humanity. All event times are displayed based on UTC timezone. Journey through the timeless wisdoms and the enduring legacy of one of the most revered prophets in Islamic tradition. Join us as we delve into the profound teachings and inspiring life of Prophet Ibrahim, exploring… Hasanain Institute is coming to Ohio! The Legacy of Prophet Ibrahim Journey through the timeless wisdoms and the enduring legacy of one of the most revered prophets in Islamic tradition."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Pir Hadi Hassan Bux Shah Jilani",
+                "url": "https://en.wikipedia.org/wiki/Pir_Hadi_Hassan_Bux_Shah_Jilani",
+                "content": "| ![](https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Ambox_important.svg/80px-Ambox_important.svg.png) | **A major contributor to this article appears to have a [close connection](https://en.wikipedia.org/wiki/Wikipedia:Conflict_of_interest) with its subject. ** It may require cleanup to comply with Wikipedia's content policies, particularly [neutral point of view](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view). Please discuss further on the [talk page](https://en.wikipedia.org/wiki/Talk:Pir_Hadi_Hassan_Bux_Shah_Jilani)._(March 2024)__([Learn how and when to remove this message](https://en.wikipedia.org/wiki/Help:Maintenance_template_removal))_ | | [![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Ambox_rewrite.svg/80px-Ambox_rewrite.svg.png)](https://en.wikipedia.org/wiki/File:Dargha_Hadi_Hassan_Bux_Shah_Jilani_duthro_sharif.jpg) Shrine of Pir Hadi Hassan Bux Shah jilani | | Born | 1846 AD (1262 [A.H.](https://en.wikipedia.org/wiki/Hijri_year)) Dargah Bhuro Bhawan Shah Jilani, Buxho Laghari, [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad,_Sindh), [Sindh](https://en.wikipedia.org/wiki/Sindh) [British India](https://en.wikipedia.org/wiki/British_Raj) (present-day [Pakistan](https://en.wikipedia.org/wiki/Pakistan)) |"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "system_fingerprint": "fp_de235176ee",
+    "usage": {
+      "prompt_tokens": 2175,
+      "completion_tokens": 195,
+      "total_tokens": 2370,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

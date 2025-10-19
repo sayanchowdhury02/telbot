@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-10-19T11:58:59.360094",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "id": "gen-1760855334-rwDPeDW8WAEQTTHrlX7Z",
+    "provider": "OpenAI",
+    "model": "openai/gpt-4-turbo",
+    "object": "chat.completion",
+    "created": 1760855336,
+    "choices": [
+      {
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Mohit Goyani is a software engineer at Samsung R&D Delhi, where he works on advanced motion detection systems using WiFi Channel State Information (CSI). His expertise lies in adapting CSI-based algorithms for deployment on low-computation platforms such as TizenRT, ensuring efficient performance under resource constraints. He also integrates deep learning models into embedded devices for real-time motion detection, showcasing his proficiency in edge AI, wireless sensing, and IoT technologies. For more details, visit his [LinkedIn profile](https://in.linkedin.com/in/mohit-goyani-904750202).",
+          "refusal": null,
+          "reasoning": null,
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Mohit Goyani - Software Engineer at Samsung R&D Delhi",
+                "url": "https://in.linkedin.com/in/mohit-goyani-904750202",
+                "content": "### Software Engineer at [Samsung India](https://www.linkedin.com/company/samsung-india) - ### Software Engineer at [Samsung India](https://www.linkedin.com/company/samsung-india) Working on motion detection systems utilizing WiFi Channel State Information (CSI), which captures fine-grained wireless signal variations caused by environmental dynamics such as human motion. Optimizing and adapting existing CSI-based algorithms for deployment on low-computation platforms, including TizenRT, to ensure efficient performance under resource constraints. Integrating deep learning models into embedded devices to enable real-time motion detection, showcasing expertise in edge AI, wireless sensing, and IoT technologies."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Goyani Tech | LinkedIn",
+                "url": "https://in.linkedin.com/company/goyani-tech",
+                "content": " Empowering businesses with next-gen IT solutions.  Goyani Tech is your one-stop destination for top-notch IT services and consulting. We specialise in website development, application development, and end-to-end digital transformation solutions. With a deep passion for technology and innovation, our mission is to help businesses go digital and unlock their full potential. We don't just develop software—we craft intelligent, scalable, and user-friendly solutions tailored to your unique needs. At Goyani Tech, we focus on turning ideas into impressive functional products. Our team harnesses the power of next-generation technologies to deliver exceptional outcomes that drive real business value."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "CV_mgoyani",
+                "url": "https://www.scribd.com/document/714028828/CV-mgoyani",
+                "content": "Dr. Mahesh Goyani is an educator and researcher who has over 15 years of experience in teaching. He currently works as an Assistant Professor at Government Engineering College in Modasa, Ind… Dr. Mahesh Goyani is an educator and researcher who has over 15 years of experience in teaching. He currently works as an Assistant Professor at Government Engineering College in Modasa, India. His areas of research include pattern recognition, machine learning, and image processing. He holds a Ph.D. in Facial Expression Recognition and has published papers in various journals and conferences. In addition to teaching, he also conducts workshops and training programs on topics such as machine learning algorithms, data visualization, and deep learning."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Goyani Technologies Private Limited | Company Profile",
+                "url": "https://www.thecompanycheck.com/company/goyani-technologies-private-limited/U62090GJ2024PTC150188",
+                "content": "Help us reach more people by sharing this content on your favorite platform![WhatsApp](https://api.whatsapp.com/send?text=Goyani Technologies Pvt Ltd | Company Report %20 https://www.thecompanycheck.com/company/goyani-technologies-private-limited/U62090GJ2024PTC150188) [Email](https://www.thecompanycheck.com/cdn-cgi/l/email-protection#b28dc1c7d0d8d7d1c68ff5ddcbd3dcdb92e6d7d1dadcdddeddd5dbd7c192e2c4c692fec6d692ce92f1dddfc2d3dccb92e0d7c2ddc0c694d3dfc289d0ddd6cb8ffadb9e9782f39782f3f7cac2deddc0d7978082f5ddcbd3dcdb978082e6d7d1dadcdddeddd5dbd7c1978082e2c0dbc4d3c6d7978082fedbdfdbc6d7d69780f1978082d3978082ded7d3d6dbdcd5978082e1c7c0d3c69fd0d3c1d7d6978082d1dddfc2d3dccb978082d7c1c6d3d0dedbc1dad7d6978082dbdc978082808280869c978082f6dbc4d7978082dbdcc6dd978082dbc6c1978082d4dbdcd3dcd1dbd3dec19780f1978082c1dad3c0d7daddded6d7c0c19780f1978082d6dbc0d7d1c6ddc0c19780f1978082dbdcc4d7c1c6ddc0c19780f1978082d3dcd6978082ded7d5d3de978082dbdcc1dbd5dac6c19c9782f39782f3dac6c6c2c19781f39780f49780f4c5c5c59cc6dad7d1dddfc2d3dccbd1dad7d1d99cd1dddf9780f4d1dddfc2d3dccb9780f4d5ddcbd3dcdb9fc6d7d1dadcdddeddd5dbd7c19fc2c0dbc4d3c6d79fdedbdfdbc6d7d69780f4e78480828b82f5f880828086e2e6f1838782838a8a) [Facebook](https://www.facebook.com/sharer/sharer.php?u=https://www.thecompanycheck.com/company/goyani-technologies-private-limited/U62090GJ2024PTC150188) [Twitter](https://twitter.com/intent/tweet?url=https://www.thecompanycheck.com/company/goyani-technologies-private-limited/U62090GJ2024PTC150188&text=Uncover the story of Goyani Technologies Private Limited, a Surat-based company established in 2024. Review its financials, shareholders, directors, and more.) [LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://www.thecompanycheck.com/company/goyani-technologies-private-limited/U62090GJ2024PTC150188&title=Goyani Technologies Pvt Ltd | Company Report&summary=Explore Goyani Technologies Private Limited, a leading Surat-based company established in 2024. Dive into its financials, shareholders, directors, investors, and legal insights.&source=TheCompanyCheck) Copy URL **Goyani Technologies Private Limited (GTPL)** is a Private Limited Indian Non-Government Company incorporated in India on 01 April 2024 (One year 26 days old ). Its registered office is in Surat, Gujarat, India. The Company's status is Active It's a company limited by shares with an authorized capital of Rs 0.10 M and a paid-up capital of Rs 0.10 M, as per Ministry of Corporate Affairs (MCA) records. Explore comprehensive data for Goyani Technologies Private Limited, including financials, compliance details, shareholding patterns, and litigation history."
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "end_index": 0,
+                "start_index": 0,
+                "title": "Freelance WordPress Web Developer - Mohit Goyal",
+                "url": "https://mohitgoyal.in/",
+                "content": "![Nortek Woocomerce Website Development](https://mohitgoyal.in/wp-content/uploads/2023/09/smartmockups_lm8zg13v-768x576.jpg)\\ ![Janssen Neuroscience (A unit of Johnson & Johnson) Wordpress Development](https://mohitgoyal.in/wp-content/uploads/2023/01/smartmockups_ldddwpvy-min-768x576.jpg)\\ ![Flutter Learning WordPress Development](https://mohitgoyal.in/wp-content/uploads/2022/08/smartmockups_lddelfod-min-768x576.jpg)\\ ![Upskill.Ionots.Com WordPress Development](https://mohitgoyal.in/wp-content/uploads/2023/03/smartmockups_lfm8935v-768x576.jpg)\\"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "system_fingerprint": "fp_de235176ee",
+    "usage": {
+      "prompt_tokens": 2459,
+      "completion_tokens": 115,
+      "total_tokens": 2574,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

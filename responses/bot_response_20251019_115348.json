@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-10-19T11:53:48.968132",
+  "telegram_endpoint": "https://api.telegram.org/bot",
+  "response_data": {
+    "ok": true,
+    "result": {
+      "message_id": 12,
+      "from": {
+        "id": 8219279644,
+        "is_bot": true,
+        "first_name": "nayas",
+        "username": "nayas_saybot"
+      },
+      "chat": {
+        "id": 1029675839,
+        "first_name": "Sayan",
+        "last_name": "Chowdhury",
+        "username": "Dwightschrute2",
+        "type": "private"
+      },
+      "date": 1760855028,
+      "text": "🤖 AI Response:\n\nYadheedhya is an Applied AI Engineer at Pear Protocol. He has contributed significantly to the development of AI technologies, including working on the summarization model for wikis at IQ.Wiki on the blockchain. Yadheedhya played a crucial role in tuning the Flan-T-5 base model with custom datasets, optimizing it from few-shot inference to zero-shot inference, and reducing the cost per inference relative to OpenAI's GPT-3.\n\nHe is involved in deploying models in serverless environments and integrating them with REST APIs in the backend. Additionally, Yadheedhya has made major contributions to the IQ GPT (AI Search Engine), using the Langchain framework for various modules in workflow, implementing different scraping techniques to prepare the IQ GPT backend, and working with APIs like coingeko and blockchair, as well as managing a PostgreSQL database for vector storage. \n\nFor more details on his professional background and contributions, you could check his [LinkedIn profile](https://in.linkedin.com/in/yadheedhya).\n\n📊 Model: openai/gpt-4-turbo\n📈 Usage: 1802 prompt tokens, 205 completion tokens, 2007 total tokens\n\n⏰ Generated at: 2025-10-19 11:53:46",
+      "entities": [
+        {
+          "offset": 3,
+          "length": 12,
+          "type": "bold"
+        },
+        {
+          "offset": 1006,
+          "length": 37,
+          "type": "url"
+        },
+        {
+          "offset": 1050,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1079,
+          "length": 6,
+          "type": "bold"
+        },
+        {
+          "offset": 1150,
+          "length": 33,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "url": "https://in.linkedin.com/in/yadheedhya"
+      }
+    }
+  }
+}
